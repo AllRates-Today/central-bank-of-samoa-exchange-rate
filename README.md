@@ -32,21 +32,21 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-04 by Central Bank of Samoa — 11 rates. Updated 2026-12-04.</summary>
+<summary>Table as text: published 2026-12-07 by Central Bank of Samoa — 11 rates. Updated 2026-12-07.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| WST | AUD | indicative | 0.53116 |
-| WST | CNH | indicative | 2.34494 |
-| WST | CNY | indicative | 2.3451 |
-| WST | EUR | indicative | 0.32534 |
-| WST | FJD | indicative | 0.81087 |
-| WST | GBP | indicative | 0.27339 |
-| WST | JPY | indicative | 56.57745 |
-| WST | NZD | indicative | 0.6523 |
-| WST | USD | buy | 0.36058 |
-| WST | USD | indicative | 0.35208 |
-| WST | USD | sell | 0.34358 |
+| WST | AUD | indicative | 0.53309 |
+| WST | CNH | indicative | 2.34082 |
+| WST | CNY | indicative | 2.34021 |
+| WST | EUR | indicative | 0.32447 |
+| WST | FJD | indicative | 0.81218 |
+| WST | GBP | indicative | 0.27047 |
+| WST | JPY | indicative | 56.43438 |
+| WST | NZD | indicative | 0.65323 |
+| WST | USD | buy | 0.35965 |
+| WST | USD | indicative | 0.35115 |
+| WST | USD | sell | 0.34265 |
 
 </details>
 
